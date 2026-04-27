@@ -18,7 +18,7 @@ mlflow>=2.9
 
 # Streaming (kafka/redis clients — no broker needed for unit tests)
 kafka-python>=2.0
-redis>=5.0
+redis>=7.4.0
 
 # API & Serving
 fastapi>=0.104
