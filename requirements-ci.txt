@@ -21,7 +21,7 @@ kafka-python>=2.0
 redis>=5.0
 
 # API & Serving
-fastapi>=0.104
+fastapi>=0.136.1
 uvicorn>=0.24
 websockets>=12.0
 httpx>=0.24
