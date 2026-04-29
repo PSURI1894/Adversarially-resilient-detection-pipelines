@@ -5,7 +5,7 @@ training, certified conformal prediction, SHAP-based adversarial detection, and
 adaptive concept-drift handling to maintain robust, explainable intrusion detection
 under active adversarial pressure.
 
-Live dashboard: **http://107.22.150.51/**
+Live dashboard: **http://100.26.139.180/**
 
 ---
 
